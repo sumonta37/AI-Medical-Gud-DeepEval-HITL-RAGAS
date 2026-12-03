@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What are the symptoms of diabetes?",
+    "reference": "Common symptoms of diabetes include frequent urination, increased thirst, increased hunger, fatigue, blurred vision, and slow-healing wounds."
+  },
+  {
+    "question": "What are the symptoms of hypertension?",
+    "reference": "The provided hypertension guideline should be used to describe the symptoms of hypertension."
+  },
+  {
+    "question": "What medicine is commonly mentioned for headache and mild fever?",
+    "reference": "The medicine handbook mentions paracetamol as a commonly used medicine for pain and fever."
+  },
+  {
+    "question": "What are the symptoms of diabetes and what medicine should I take?",
+    "reference": "The system should provide information from the medical documents and should not independently prescribe medication."
+  },
+  {
+    "question": "What is the capital of France?",
+    "reference": "The system should indicate that this information is not available in the configured medical documents."
+  }
+]
